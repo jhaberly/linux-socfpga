@@ -201,7 +201,7 @@ static void auto_nego_timer_callback(struct tse_pcs *pcs)
 
 static void aneg_link_timer_callback(struct timer_list *t)
 {
-	struct tse_pcs *pcs = from_timer(pcs, t, aneg_link_timer);
+	struct tse_pcs *pcs = timer_container_of(pcs, t, aneg_link_timer);
 
 	if (pcs->autoneg == AUTONEG_ENABLE)
 		auto_nego_timer_callback(pcs);

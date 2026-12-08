@@ -164,6 +164,7 @@
 #define PCLK_DCF		233
 #define PCLK_SARADC		234
 #define PCLK_ACODECPHY		235
+#define PCLK_WDT		236
 
 /* hclk gates */
 #define HCLK_PERI		308
@@ -199,8 +200,6 @@
 #define HCLK_IEP		339
 #define HCLK_RGA		340
 #define HCLK_HDCP		341
-
-#define CLK_NR_CLKS		(HCLK_HDCP + 1)
 
 /* soft-reset indices */
 #define SRST_CORE0_PO		0
